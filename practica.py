@@ -1,0 +1,8 @@
+print("Favor de ingresar la informacion del paciente")
+NombrePaciente = input("Nombre Completo del Paciente: ")
+EdadPaciente = input("Edad del paciente: ")
+PesoPaciente = int ( input("Peso del paciente (kg): "))
+EstaturaPaciente = float ( input("Estatura del paciente (m): "))
+TemperaturaPaciente = input("Temperatura del paciente: ")
+IMC = PesoPaciente/(EstaturaPaciente**2)
+print("Indice de masa corporal: ",IMC)
