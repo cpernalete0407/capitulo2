@@ -1,3 +1,6 @@
+print("------Practica 1 AstraZeneca------")
+print("Creado por: Carla Pernalete")
+print("todos los derechos reservados")
 print("Favor de ingresar la informacion del paciente")
 NombrePaciente = input("Nombre Completo del Paciente: ")
 EdadPaciente = input("Edad del paciente: ")
